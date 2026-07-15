@@ -1,0 +1,12 @@
+PyQt6>=6.7.0
+keyboard>=0.13.5
+pyperclip>=1.9.0
+psutil>=6.1.0
+requests>=2.32.0
+pywin32>=306
+mss>=9.0.1
+Pillow>=10.0.0
+pytesseract>=0.3.13
+# Optional: better OCR preprocessing
+opencv-python>=4.9.0
+numpy>=1.26.0

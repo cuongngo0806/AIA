@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "general": {
+    "replace_mode": "preview",
+    "start_with_windows": true,
+    "start_minimized": true,
+    "enabled": true,
+    "popup_position": "center",
+    "popup_show_original": true,
+    "theme": "auto",
+    "notify_on_toggle": true
+  },
+  "features": {
+    "rewrite": {
+      "enabled": true,
+      "hotkey": "ctrl+shift+t",
+      "description": "Improve grammar & writing style, replace in place",
+      "language": "en"
+    },
+    "spellcheck": {
+      "enabled": true,
+      "hotkey": "f2",
+      "explain_errors": true,
+      "description": "Check spelling, suggest corrections",
+      "language": "en"
+    },
+    "translate": {
+      "enabled": true,
+      "hotkey": "f3",
+      "target_language": "vi",
+      "description": "Auto-detect language and translate"
+    },
+    "ocr_translate": {
+      "enabled": true,
+      "hotkey": "f4",
+      "target_language": "vi",
+      "ocr_languages": "eng+vie",
+      "confidence_threshold": 70,
+      "description": "Capture screen region, OCR, translate"
+    },
+    "toggle_all": {
+      "enabled": true,
+      "hotkey": "f10"
+    }
+  },
+  "provider": {
+    "endpoint": "http://localhost:20128/v1",
+    "model": "kr/claude-haiku-4.5",
+    "timeout": 60,
+    "max_retries": 1
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "tesseract_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "preprocessing": true,
+    "preprocessing_mode": "default"
+  },
+  "ignore_list": [
+    "cmd.exe",
+    "powershell.exe",
+    "WindowsTerminal.exe",
+    "Code.exe",
+    "devenv.exe",
+    "explorer.exe"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "general": {
+    "replace_mode": "preview",
+    "start_with_windows": true,
+    "start_minimized": true,
+    "enabled": true,
+    "popup_position": "center",
+    "popup_show_original": true,
+    "theme": "auto",
+    "notify_on_toggle": true
+  },
+  "features": {
+    "rewrite": {
+      "enabled": true,
+      "hotkey": "f1",
+      "language": "auto",
+      "description": "Improve grammar & writing style, replace in place"
+    },
+    "spellcheck": {
+      "enabled": true,
+      "hotkey": "f3",
+      "language": "auto",
+      "explain_errors": true,
+      "description": "Check spelling, suggest corrections"
+    },
+    "translate": {
+      "enabled": true,
+      "hotkey": "f4",
+      "target_language": "vi",
+      "description": "Auto-detect language and translate"
+    },
+    "ocr_translate": {
+      "enabled": true,
+      "hotkey": "f5",
+      "target_language": "vi",
+      "ocr_languages": "eng+vie",
+      "confidence_threshold": 70,
+      "description": "Capture screen region, OCR, translate"
+    },
+    "toggle_all": {
+      "enabled": true,
+      "hotkey": "f10"
+    }
+  },
+  "provider": {
+    "api_key": "",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "model": "meta-llama/llama-3.3-70b-instruct:free",
+    "timeout": 30,
+    "max_retries": 2
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "tesseract_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "preprocessing": true,
+    "preprocessing_mode": "default"
+  },
+  "ignore_list": [
+    "cmd.exe",
+    "powershell.exe",
+    "WindowsTerminal.exe",
+    "Code.exe",
+    "devenv.exe",
+    "explorer.exe"
+  ]
+}
